@@ -33,7 +33,6 @@ Er zijn vier kamers (woonkamer, keuken, hotelkamer en garage), 21 soorten sporen
 - Dit is oefenmateriaal. Het vervangt geen opleiding of werkinstructie.
 - De regels komen vooral uit Amerikaanse en internationale handleidingen. Nederlandse voorschriften van politie en NFI kunnen afwijken en gaan voor.
 - Eigen keuzes van dit programma: de indeling in drie groepen bij *Volgorde*, en bij *Inmeten* de grens van 30° tot 150° tussen de meetlijnen.
-- Voor de fles is geen aparte regel gevonden. Dat antwoord volgt uit de algemene regels voor breekbare voorwerpen.
 - Kleine sporen zijn groter getekend dan in het echt. Onder of achter meubels kijken kan niet.
 - Getest in Chromium, op computerformaat en telefoonformaat. Niet getest in Firefox en Safari, en niet beoordeeld door een forensisch onderzoeker.
 
@@ -47,8 +46,8 @@ Alles gebeurt op je eigen apparaat; ook je resultaten blijven daar. Het programm
 - [NIJ: Crime Scene Investigation, NCJ 200160 (2004)](https://www.ojp.gov/pdffiles1/nij/200160.pdf), voor biologische sporen vóór poeder, en vingerafdrukken
 - [FBI: Handbook of Forensic Services](https://www.fbi.gov/file-repository/handbook-of-forensic-services-pdf.pdf), voor verzamelen en verpakken per soort spoor
 - [California Department of Justice: Evidence Collection](https://www.oag.ca.gov/sites/all/files/agweb/pdfs/cci/reference/evidence_collection.pdf), voor bloed, messen en drugs
-- [Ohio BCI: Packaging Suggestions](https://ohioattorneygeneral.gov/Files/Law-Enforcement/BCI/Laboratory-Division/TE-Packaging-Suggestions), voor vezels, glas en schoensporen
-- [OSAC: Trace Materials Crime Scene Investigation Guide (concept, 2020)](https://www.nist.gov/document/trace-materials-crime-scene-investigation-guideaug-2020), voor haren, grond, gereedschap en brandresten
+- [Ohio BCI: Packaging Suggestions](https://ohioattorneygeneral.gov/Files/Law-Enforcement/BCI/Laboratory-Division/TE-Packaging-Suggestions), voor vezels, glas verzamelen en schoensporen
+- [OSAC: Trace Materials Crime Scene Investigation Guide (concept, 2020)](https://www.nist.gov/document/trace-materials-crime-scene-investigation-guideaug-2020), voor haren, glas, grond, gereedschap en brandresten
 - [OSAC 2021-N-0018: On-Scene Collection and Preservation of Physical Evidence (concept, 2021)](https://www.nist.gov/system/files/documents/2021/04/01/2021-N-0018_Standard%20for%20On-Scene%20Collection%20and%20Preservation%20of%20Physical%20Evidence_DRAFT%20OSAC%20PROPOSED.pdf), voor algemene regels
 - [NIJ Firearms Examiner Training](https://nij.ojp.gov/nij-hosted-online-training-courses/firearms-examiner-training/module-06/preservation-and-packaging), voor hulzen
 - [Virginia Department of Forensic Science](https://dfs.virginia.gov/question__answer/how-should-mobile-devices-be-packaged-to-prevent-loss-of-evidence-data/), voor telefoons
