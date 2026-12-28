@@ -11,7 +11,7 @@ const Scene = (() => {
     shirt: { how: ['whole'], pack: ['paper'], rank: 2, on: ['floor'], r: 27, src: ['fbi', 'ca'] },
     hair: { how: ['tweezers', 'lift'], pack: ['fold', 'envelope'], rank: 1, on: ['soft', 'hard', 'floor'], r: 9, src: ['fbi', 'osac'] },
     fibre: { how: ['tweezers', 'lift'], pack: ['fold', 'envelope'], rank: 1, on: ['soft', 'hard'], r: 8, src: ['ohio', 'fbi'] },
-    glass: { how: ['tweezers'], pack: ['box', 'tub'], rank: 2, on: ['window'], r: 17, src: ['ohio', 'osac'] },
+    glass: { how: ['tweezers'], pack: ['box', 'tub', 'fold'], rank: 2, on: ['window'], r: 17, src: ['osac', 'fbi', 'ohio', 'ca'] },
     shoeDust: { how: ['lift'], pack: ['flat'], rank: 1, on: ['bare'], r: 17, light: 'side', src: ['ohio', 'fbi'] },
     print: { how: ['powder'], pack: ['flat'], rank: 3, on: ['smooth'], r: 10, light: 'side', src: ['nij'] },
     bottle: { how: ['whole'], pack: ['box', 'plastic'], rank: 2, on: ['floor', 'hard'], r: 16, src: ['fbi', 'osac2'] },
