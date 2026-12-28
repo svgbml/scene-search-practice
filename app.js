@@ -213,6 +213,7 @@ function renderResults() {
   const worst = Object.entries(recall('types', {})).filter(([, r]) => r[0]).sort((a, b) => b[1][0] / b[1][1] - a[1][0] / a[1][1]).slice(0, 3);
   $('mostMissed').textContent = worst.length ? t('mostMissed', { list: worst.map(([k, r]) => `${t('t_' + k)} (${t('of', { n: r[0], total: r[1] })})`).join(', ') }) : '';
   $('clear').hidden = !rows.length;
+  showProgress($('results'), rows.map((k) => [...bothNames('r_' + k), all[k][0], all[k][1]]));
 }
 function render(top) {
   document.querySelectorAll('#rooms button').forEach((b) => b.setAttribute('aria-current', b.dataset.room === room));
