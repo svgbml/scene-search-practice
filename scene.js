@@ -6,30 +6,30 @@ const Scene = (() => {
   // rank: 1 = easily lost, so first; 2 = the rest; 3 = needs powder, so last.
   // light: what is needed to see it. on: where it can lie. r: how large it is.
   const TYPES = {
-    bloodWet: { how: ['swab'], pack: ['paper'], rank: 1, on: ['floor', 'hard'], r: 16, src: ['fbi', 'ca'] },
-    bloodDry: { how: ['swab'], pack: ['paper'], rank: 2, on: ['floor', 'hard'], r: 13, src: ['fbi', 'ca'] },
+    bloodWet: { how: ['swab'], pack: ['envelope', 'paper'], rank: 1, on: ['floor', 'hard'], r: 16, src: ['fbi', 'ca'] },
+    bloodDry: { how: ['swab'], pack: ['envelope', 'paper'], rank: 2, on: ['floor', 'hard'], r: 13, src: ['fbi', 'ca'] },
     shirt: { how: ['whole'], pack: ['paper'], rank: 2, on: ['floor'], r: 27, src: ['fbi', 'ca'] },
-    hair: { how: ['tweezers', 'lift'], pack: ['fold', 'paper'], rank: 1, on: ['soft', 'hard', 'floor'], r: 9, src: ['fbi', 'osac'] },
-    fibre: { how: ['tweezers', 'lift'], pack: ['fold', 'paper'], rank: 1, on: ['soft', 'hard'], r: 8, src: ['ohio', 'fbi'] },
-    glass: { how: ['tweezers'], pack: ['box'], rank: 2, on: ['window'], r: 17, src: ['ohio', 'osac'] },
+    hair: { how: ['tweezers', 'lift'], pack: ['fold', 'envelope'], rank: 1, on: ['soft', 'hard', 'floor'], r: 9, src: ['fbi', 'osac'] },
+    fibre: { how: ['tweezers', 'lift'], pack: ['fold', 'envelope'], rank: 1, on: ['soft', 'hard'], r: 8, src: ['ohio', 'fbi'] },
+    glass: { how: ['tweezers'], pack: ['box', 'tub'], rank: 2, on: ['window'], r: 17, src: ['ohio', 'osac'] },
     shoeDust: { how: ['lift'], pack: ['flat'], rank: 1, on: ['bare'], r: 17, light: 'side', src: ['ohio', 'fbi'] },
     print: { how: ['powder'], pack: ['flat'], rank: 3, on: ['smooth'], r: 10, light: 'side', src: ['nij'] },
     bottle: { how: ['whole'], pack: ['box', 'plastic'], rank: 2, on: ['floor', 'hard'], r: 16, src: ['fbi', 'osac2'] },
-    butt: { how: ['tweezers'], pack: ['paper'], rank: 2, on: ['floor'], r: 6, src: ['fbi'] },
-    casing: { how: ['tweezers', 'whole'], pack: ['box', 'paper'], rank: 2, on: ['floor'], r: 5, src: ['nijf', 'fbi'] },
+    butt: { how: ['tweezers'], pack: ['envelope', 'paper'], rank: 2, on: ['floor'], r: 6, src: ['fbi'] },
+    casing: { how: ['tweezers', 'whole'], pack: ['box', 'envelope', 'paper'], rank: 2, on: ['floor'], r: 5, src: ['nijf', 'fbi'] },
     knife: { how: ['whole'], pack: ['box'], rank: 2, on: ['floor', 'hard'], r: 21, src: ['ca'] },
     driver: { how: ['whole'], pack: ['box'], rank: 2, on: ['floor'], r: 16, src: ['osac'] },
     phone: { how: ['isolate'], pack: ['faraday'], rank: 1, on: ['floor', 'soft', 'hard'], r: 10, src: ['dfs', 'nist'] },
-    note: { how: ['whole'], pack: ['paper', 'flat', 'plastic'], rank: 2, on: ['hard', 'floor'], r: 13, src: ['fbi'] },
+    note: { how: ['whole'], pack: ['envelope', 'flat', 'paper', 'plastic'], rank: 2, on: ['hard', 'floor'], r: 13, src: ['fbi'] },
     powder: { how: ['whole'], pack: ['plastic'], rank: 2, on: ['hard'], r: 10, src: ['fbi', 'ca'] },
-    tablets: { how: ['tweezers', 'whole', 'scoop'], pack: ['plastic'], rank: 2, on: ['hard', 'floor'], r: 8, src: ['fbi', 'ca'] },
-    soil: { how: ['scoop', 'tweezers', 'whole'], pack: ['box'], rank: 2, on: ['floor'], r: 12, src: ['osac'] },
+    tablets: { how: ['tweezers', 'whole', 'scoop'], pack: ['plastic', 'tub'], rank: 2, on: ['hard', 'floor'], r: 8, src: ['fbi', 'nij'] },
+    soil: { how: ['scoop', 'tweezers', 'whole'], pack: ['tub'], rank: 2, on: ['floor'], r: 12, src: ['osac'] },
     debris: { how: ['scoop', 'whole'], pack: ['airtight'], rank: 1, on: ['scorch'], r: 17, src: ['fbi', 'osac'] },
-    stain: { how: ['swab', 'whole'], pack: ['paper'], rank: 2, on: ['soft'], r: 14, light: 'blue', src: ['fbi', 'ca'] },
+    stain: { how: ['swab', 'whole'], pack: ['envelope', 'paper'], rank: 2, on: ['soft'], r: 14, light: 'blue', src: ['fbi', 'ca'] },
     glove: { how: ['whole'], pack: ['paper'], rank: 2, on: ['floor'], r: 17, src: ['ohio', 'osac'] },
   };
   const HOW = ['swab', 'tweezers', 'lift', 'powder', 'whole', 'scoop', 'isolate'];
-  const PACK = ['paper', 'fold', 'box', 'flat', 'airtight', 'plastic', 'faraday'];
+  const PACK = ['paper', 'envelope', 'fold', 'flat', 'box', 'tub', 'airtight', 'plastic', 'faraday'];
   const THINGS = { pen: 8, coin: 5, book: 15, remote: 11, block: 14, leaf: 8, mug: 7, sock: 13, paper: 14, bolt: 5, rag: 15 };
 
   // Part of a piece of furniture where things can lie: distances from left, top, right and bottom, with the back at the top.
